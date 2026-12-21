@@ -13,3 +13,11 @@
     },{once:true});
   });
 })();
+(function(){
+  var b=document.querySelector('.burger'),m=document.getElementById('mnav');
+  if(!b||!m)return;
+  function set(o){b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'Menu band karein':'Menu kholein');if(o){m.removeAttribute('hidden')}else{m.setAttribute('hidden','')}}
+  b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true')});
+  m.addEventListener('click',function(e){if(e.target.tagName==='A')set(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});
+})();
