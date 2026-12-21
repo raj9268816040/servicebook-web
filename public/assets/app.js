@@ -1,7 +1,7 @@
 (() => {
   // APK download link. Jab APK GitHub Release (ya kisi aur public link) par upload ho jaye,
   // yahan uska seedha .apk URL daalein. Khali rehne par button "email se link maangein" ban jata hai.
-  const APK_URL = "";
+  const APK_URL = "https://github.com/raj9268816040/servicebook-web/releases/latest/download/service-book.apk";
   const SUPPORT_EMAIL = "myjig.in@gmail.com";
 
   const dialog = document.getElementById("apkModal");
