@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://getservicebook.in/sitemap.xml
