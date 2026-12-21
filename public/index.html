@@ -10,39 +10,44 @@
 <meta property="og:title" content="Service Book: apni service ka poora hisaab">
 <meta property="og:description" content="Call aate hi customer ki history, reminders, premium invoice aur stock. Service technicians ke liye Android app.">
 <meta property="og:url" content="https://getservicebook.in/">
-<meta name="theme-color" content="#12746A">
+<meta name="theme-color" content="#0B5249">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/home.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Service Book","operatingSystem":"Android","applicationCategory":"BusinessApplication","offers":{"@type":"Offer","price":"199","priceCurrency":"INR"},"url":"https://getservicebook.in/"}
 </script>
 </head>
 <body>
-<header class="topbar">
+<header class="topbar over" id="topbar">
   <div class="container topbar-inner">
     <a href="/" class="brand"><img src="/assets/logo.png" alt="" width="34" height="34">Service Book</a>
     <nav class="nav-links" aria-label="Main">
       <a href="#features">Features</a>
       <a href="#pricing">Price</a>
       <a href="#faq">Sawal</a>
-      <button class="btn btn-primary" type="button" data-apk>Free trial</button>
+      <a class="btn btn-primary" href="https://github.com/raj9268816040/servicebook-web/releases/latest/download/service-book.apk" download>Download</a>
     </nav>
   </div>
 </header>
 
 <main>
-  <section class="hero" id="top">
+  <section class="hero2" id="top">
     <div class="container hero-grid">
       <div>
         <span class="pill-badge">Sabhi service technicians ke liye</span>
         <h1>Call aate hi pata chale: <span>kaun customer, kab service hui.</span></h1>
         <p class="hero-sub">Service Book aapke customer, service reminder, warranty/AMC aur invoice ek hi app mein rakhta hai. Phone bajte hi customer ki history screen par aa jati hai. Bina internet bhi chalta hai.</p>
         <div class="hero-actions">
-          <button class="btn btn-primary btn-lg" type="button" data-apk>15 din free try karein</button>
-          <a href="#features" class="btn btn-outline btn-lg">Kya-kya milta hai</a>
+          <a class="dl-btn" href="https://github.com/raj9268816040/servicebook-web/releases/latest/download/service-book.apk" download>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a1 1 0 0 1 1 1v9.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.4L11 13.6V4a1 1 0 0 1 1-1zM5 19a1 1 0 1 1 0-2h14a1 1 0 1 1 0 2z"/></svg>
+            <span>Android app download karein<small>Seedha install · 15 din free</small></span>
+          </a>
+          <a href="#features" class="link-plain">Kya-kya milta hai</a>
         </div>
-        <p class="fine">Android app. Card ki zarurat nahi. Trial ke baad ₹199/mahina.</p>
+        <p class="fine">Card ki zarurat nahi. Trial ke baad ₹199/mahina.</p>
+        <p class="install-hint">Install karte waqt phone "unknown source" ka sawal pooche to <b>Allow</b> dabayein. Ye seedha download hone wali app ke liye normal hai.</p>
       </div>
       <div class="phone-frame" role="img" aria-label="Incoming call par Service Book ka popup, namuna">
         <div class="phone-screen">
@@ -58,6 +63,7 @@
         </div>
       </div>
     </div>
+    <div class="wave" aria-hidden="true"><svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path fill="#F6FAF9" d="M0 90V40c180 40 360 50 540 30S900 0 1140 10c120 5 220 20 300 40v40z"/></svg></div>
   </section>
 
   <section class="trades" aria-label="Kin kaam ke liye">
@@ -67,46 +73,39 @@
     </div>
   </section>
 
-  <div class="strip"><div class="container strip-inner">
-    <span><i></i>Offline-first, net na ho tab bhi</span>
-    <span><i></i>Hindi mein bhi invoice</span>
-    <span><i></i>Cloud backup aur restore</span>
-    <span><i></i>Google ya email se login</span>
-  </div></div>
-
-  <section class="section">
+  <section id="features" class="section">
     <div class="container">
-      <div class="section-head">
-        <span class="eyebrow">Kyun Service Book</span>
-        <h2>Diary, copy aur yaadasht se thak gaye?</h2>
-        <p>Customer ka number diary mein, service ki tareekh WhatsApp mein, payment dimaag mein. Service Book ye sab ek jagah laata hai.</p>
-      </div>
-      <div class="pain">
-        <div><h3>Pehle</h3><ul><li>Call aaya, pata nahi kaun hai</li><li>Service ka time nikal gaya, customer doosre ke paas chala gaya</li><li>Warranty/AMC kab khatam, yaad nahi</li><li>Invoice haath se likha, sada sa</li></ul></div>
-        <div class="after"><h3>Service Book ke saath</h3><ul><li>Call par naam, history aur baaki rakam dikhti hai</li><li>Reminder pehle se aata hai, aap customer ko yaad dilate hain</li><li>Warranty/AMC expiry se pehle alert</li><li>Premium invoice, logo aur UPI QR ke saath</li></ul></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="features" class="section section-alt">
-    <div class="container">
-      <div class="section-head">
+      <div class="section-head" style="margin-inline:auto;text-align:center">
         <span class="eyebrow">Features</span>
-        <h2>Ek app, poori service ka hisaab</h2>
-        <p>Technician ke roz ke kaam ke hisaab se banaya gaya. Koi bhaari CRM nahi.</p>
+        <h2>Technician ke roz ke kaam ke liye</h2>
+        <p>Ek app, poori service ka hisaab. Koi bhaari CRM nahi.</p>
       </div>
-      <div class="features-grid">
-        <article class="feature-card"><div class="f-icon"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></div><h3>Caller ID popup</h3><p>Customer ka call aate hi naam, pichli service, AMC aur baaki payment screen par.</p></article>
-        <article class="feature-card"><div class="f-icon"><svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/></svg></div><h3>Smart reminders</h3><p>Agli service, warranty aur AMC expiry ka alert. Kitne din pehle, ye aap khud tay karte hain.</p></article>
-        <article class="feature-card"><div class="f-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h5"/></svg></div><h3>Premium invoice</h3><p>Apna logo, GSTIN, kai items, Hindi naam aur UPI QR. PDF banakar WhatsApp par bhejein.</p></article>
-        <article class="feature-card"><div class="f-icon"><svg viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5v8l9 5 9-5zM3.3 7.5L12 12.5l8.7-5M12 22.5v-10"/></svg></div><h3>Parts, stock aur munafa</h3><p>Apne kaam ke common spare parts pehle se bhare milte hain. Bas rate aur quantity bharein. Har bill par munafa dikhta hai.</p></article>
-        <article class="feature-card"><div class="f-icon"><svg viewBox="0 0 24 24"><path d="M12 15V3M7 8l5-5 5 5M5 21h14a2 2 0 0 0 2-2v-4M3 15v4a2 2 0 0 0 2 2"/></svg></div><h3>Backup aur restore</h3><p>Data cloud par surakshit. Phone badle ya kho jaye, restore karke wahin se shuru.</p></article>
-        <article class="feature-card"><div class="f-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h3>WhatsApp aur export</h3><p>Customer ko ek tap mein WhatsApp chat. Customer list Excel/CSV mein export karein.</p></article>
+      <div class="feat-row">
+        <div class="feat-col">
+          <div class="feat-item"><div class="f-icon"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></div><div><h3>Caller ID popup</h3><p>Call aate hi naam, pichli service, AMC aur baaki payment screen par.</p></div></div>
+          <div class="feat-item"><div class="f-icon"><svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/></svg></div><div><h3>Smart reminders</h3><p>Agli service, warranty aur AMC expiry ka alert. Kitne din pehle, ye aap tay karte hain.</p></div></div>
+          <div class="feat-item"><div class="f-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h5"/></svg></div><div><h3>Premium invoice</h3><p>Apna logo, GSTIN, kai items, Hindi naam aur UPI QR. PDF WhatsApp par bhejein.</p></div></div>
+        </div>
+        <div class="mock" role="img" aria-label="Reminders ka namuna screen">
+          <div class="mock-screen">
+            <div class="mock-title">Aaj ke reminders <small>Namuna</small></div>
+            <div class="rem"><div><b>Verma ji, Rohini</b><small>RO filter change</small></div><span class="tag r">Aaj</span></div>
+            <div class="rem"><div><b>Gupta Traders</b><small>AMC khatam hone wala</small></div><span class="tag a">3 din</span></div>
+            <div class="rem"><div><b>Sharma ji, Dwarka</b><small>AC service due</small></div><span class="tag a">5 din</span></div>
+            <div class="rem"><div><b>Neha Kapoor</b><small>Warranty chalu</small></div><span class="tag g">OK</span></div>
+            <div class="mock-fab">+ Naya customer</div>
+          </div>
+        </div>
+        <div class="feat-col right">
+          <div class="feat-item"><div class="f-icon"><svg viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5v8l9 5 9-5zM3.3 7.5L12 12.5l8.7-5M12 22.5v-10"/></svg></div><div><h3>Parts, stock aur munafa</h3><p>Common spare parts pehle se bhare. Bas rate aur quantity bharein. Har bill par munafa.</p></div></div>
+          <div class="feat-item"><div class="f-icon"><svg viewBox="0 0 24 24"><path d="M12 15V3M7 8l5-5 5 5M5 21h14a2 2 0 0 0 2-2v-4M3 15v4a2 2 0 0 0 2 2"/></svg></div><div><h3>Backup aur restore</h3><p>Data cloud par surakshit. Phone badle ya kho jaye, restore karke wahin se shuru.</p></div></div>
+          <div class="feat-item"><div class="f-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div><h3>WhatsApp aur export</h3><p>Customer ko ek tap mein WhatsApp chat. Customer list Excel/CSV mein export.</p></div></div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="section">
+  <section class="work">
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Shuruaat</span>
@@ -114,14 +113,65 @@
         <p>Pehli baar app khud dikhata hai ki kya kahan hai.</p>
       </div>
       <div class="steps">
-        <div class="step"><h3>App install karein</h3><p>APK install karke Google ya email se login karein.</p></div>
+        <div class="step"><h3>App install karein</h3><p>APK download karke install karein, phir Google ya email se login.</p></div>
         <div class="step"><h3>Customer jodein</h3><p>Naam, number aur service. Voice se bhi bhar sakte hain, Hindi mein bhi.</p></div>
         <div class="step"><h3>Caller ID chalu karein</h3><p>Ek baar permission dein. Phir har call par customer ki history aayegi.</p></div>
       </div>
     </div>
   </section>
 
-  <section id="pricing" class="section section-alt">
+  <section class="section">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">Kyun Service Book</span>
+        <h2>Diary, copy aur yaadasht se thak gaye?</h2>
+        <ul class="tick">
+          <li>Call par naam, history aur baaki rakam dikhti hai.</li>
+          <li>Service ka reminder pehle se aata hai, customer doosre ke paas nahi jata.</li>
+          <li>Warranty/AMC expiry se pehle alert milta hai.</li>
+          <li>Bina internet bhi chalta hai, net aane par backup ho jata hai.</li>
+        </ul>
+      </div>
+      <div class="split-media">
+        <div class="mock" role="img" aria-label="Customer history ka namuna screen">
+          <div class="mock-screen">
+            <div class="mock-title">Customer <small>Namuna</small></div>
+            <div class="caller-top" style="margin-bottom:8px"><div class="av">S</div><div><b>Sharma ji, Dwarka</b><br><small style="color:var(--muted)">Split AC, 1.5 ton</small></div></div>
+            <div class="rem"><div><b>14 Aug</b><small>Gas filling, ₹1800</small></div><span class="tag g">Paid</span></div>
+            <div class="rem"><div><b>02 Mar</b><small>General service</small></div><span class="tag g">Paid</span></div>
+            <div class="rem"><div><b>AMC</b><small>Dec tak chalu</small></div><span class="tag a">Baaki ₹300</span></div>
+            <div class="mock-fab">Naya bill banayein</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container split flip">
+      <div>
+        <span class="eyebrow">Invoice</span>
+        <h2>Sada parcha nahi, premium bill</h2>
+        <ul class="tick">
+          <li>Apna logo, business ka naam aur GSTIN bill par.</li>
+          <li>Ek bill mein kai items, Hindi naam ke saath.</li>
+          <li>UPI QR se customer wahin payment kar deta hai.</li>
+          <li>PDF banakar seedha WhatsApp par bhejein.</li>
+        </ul>
+      </div>
+      <div class="split-media">
+        <div class="inv" role="img" aria-label="Invoice ka namuna">
+          <div class="inv-top"><div><b>Aapka Business Naam</b><br><small>Invoice #0042 · namuna</small></div><b>₹2,100</b></div>
+          <div class="inv-row"><span>AC gas filling</span><span>₹1,800</span></div>
+          <div class="inv-row"><span>Capacitor</span><span>₹300</span></div>
+          <div class="inv-total"><span>Total</span><span>₹2,100</span></div>
+          <div class="inv-qr"><div class="qr"></div><small>UPI QR se payment karein</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="section">
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Price</span>
@@ -138,7 +188,7 @@
             <li>Caller ID, reminders, stock</li>
             <li>Cloud backup aur restore</li>
           </ul>
-          <button class="btn btn-light btn-block" type="button" data-apk>Free trial shuru karein</button>
+          <a class="btn btn-light btn-block" href="https://github.com/raj9268816040/servicebook-web/releases/latest/download/service-book.apk" download>Free trial shuru karein</a>
         </div>
         <div class="referral-card" id="referral">
           <h3>Dost ko batao, ₹50 kamao</h3>
@@ -151,19 +201,9 @@
 
   <!--
     TESTIMONIALS (abhi chhupa hua hai).
-    Asli users ke quotes aane par `hidden` hata dein aur [..] ki jagah unka asli naam, shehar aur baat
-    (unki ijazat ke saath) likhein. Nakli naam ya quotes na daalein.
+    Asli users ke quotes aane par yahan section jodein, unke asli naam, shehar aur ijazat ke saath.
+    Nakli naam ya quotes na daalein.
   -->
-  <section class="section" id="reviews" hidden>
-    <div class="container">
-      <div class="section-head"><h2>Technicians kya kehte hain</h2></div>
-      <div class="tgrid">
-        <div class="t"><q>[Asli quote]</q><cite>[Naam], [Shehar]</cite></div>
-        <div class="t"><q>[Asli quote]</q><cite>[Naam], [Shehar]</cite></div>
-        <div class="t"><q>[Asli quote]</q><cite>[Naam], [Shehar]</cite></div>
-      </div>
-    </div>
-  </section>
 
   <section id="faq" class="section section-alt faq">
     <div class="container faq-container">
@@ -172,7 +212,7 @@
         <h2>Aksar puchhe jaane wale sawal</h2>
       </div>
       <details><summary>Kya internet ke bina chalta hai?</summary><p>Haan. Customer, bill aur reminder phone ke andar rehte hain, isliye bina net ke chalte hain. Net milne par data cloud par backup ho jata hai.</p></details>
-      <details><summary>Install kaise karein? Play Store par hai?</summary><p>Abhi app seedha APK se install hoti hai. Play Store par jald aayegi.</p></details>
+      <details><summary>Install kaise karein? Play Store par hai?</summary><p>Abhi app seedha APK se install hoti hai. Download dabayein, file kholein aur "Install" dabayein. Play Store par jald aayegi.</p></details>
       <details><summary>Kya ye iPhone par milega?</summary><p>Abhi sirf Android. Caller ID popup Android ki permission se chalta hai.</p></details>
       <details><summary>Free trial ke baad kya hota hai?</summary><p>15 din ke baad plan lena padta hai. Aapka data aapka hi rehta hai aur dekha ja sakta hai.</p></details>
       <details><summary>Mera data surakshit hai?</summary><p>Har account ka data alag rakha jata hai. Aap kabhi bhi backup file bana sakte hain ya cloud se restore kar sakte hain. Details <a href="/privacy">Privacy Policy</a> mein hain.</p></details>
@@ -181,11 +221,15 @@
     </div>
   </section>
 
-  <section class="final">
+  <section class="download" id="download">
     <div class="container">
       <h2>Aaj hi apna pehla customer jodein</h2>
-      <p>15 din free. Card ki zarurat nahi.</p>
-      <button class="btn btn-light btn-lg" type="button" data-apk>Android APK paayein</button>
+      <p>Android phone par ek tap mein download. 15 din free, card ki zarurat nahi.</p>
+      <a class="dl-btn" href="https://github.com/raj9268816040/servicebook-web/releases/latest/download/service-book.apk" download>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a1 1 0 0 1 1 1v9.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.4L11 13.6V4a1 1 0 0 1 1-1zM5 19a1 1 0 1 1 0-2h14a1 1 0 1 1 0 2z"/></svg>
+        <span>Android app download karein<small>Version 1.0.0 · ~63 MB</small></span>
+      </a>
+      <p class="install-hint">Download ke baad file kholein. Phone "unknown source" ka sawal pooche to <b>Allow</b> dabayein.</p>
     </div>
   </section>
 </main>
@@ -196,19 +240,6 @@
     <span><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/refund">Refund</a><a href="mailto:myjig.in@gmail.com">myjig.in@gmail.com</a></span>
   </div>
 </footer>
-
-<dialog id="apkModal" aria-labelledby="apkTitle">
-  <button id="closeApkModal" class="modal-close" type="button" aria-label="Band karein">×</button>
-  <h3 id="apkTitle">Service Book Android app</h3>
-  <p class="muted">Seedha Android install · 15 din free trial</p>
-  <ol class="install-steps">
-    <li>APK download karein.</li>
-    <li>Phone mein <strong>"Install from unknown sources"</strong> allow karein.</li>
-    <li>App kholkar login karein aur Caller ID permission dein.</li>
-  </ol>
-  <a id="apkLink" href="#" class="btn btn-primary btn-block">APK</a>
-  <p id="apkNote" class="tiny-note"></p>
-</dialog>
 
 <script src="/assets/app.js" defer></script>
 </body>
