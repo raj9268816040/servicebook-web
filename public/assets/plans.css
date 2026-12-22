@@ -1,0 +1,34 @@
+/* Free / Plus / Pro plans section (index.html). styles.css ke upar. */
+.plans-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+.plan{padding:28px;border-radius:22px;border:1px solid var(--border);background:#fff;min-width:0}
+.plan h3{font-size:1.5rem}
+.plan-tag{color:var(--muted);margin-bottom:6px}
+.plan .price-line{font-size:2.6rem;color:var(--teal-dark)}
+.plan .price-line small{color:var(--muted)}
+.plan .check-list li::before{border-color:var(--teal)}
+.plan-pro{background:var(--teal);color:#fff;border-color:var(--teal)}
+.plan-pro .plan-tag,.plan-pro .plan-prices small{color:rgba(255,255,255,.8)}
+.plan-pro .check-list li::before{border-color:var(--sun)}
+.plan-prices{list-style:none;margin:12px 0 4px}
+.plan-prices li{display:grid;grid-template-columns:1fr auto;gap:0 10px;padding:10px 0;border-bottom:1px solid rgba(127,127,127,.25)}
+.plan-prices li span{font-weight:600}
+.plan-prices li b{font-size:1.5rem;line-height:1.2}
+.plan-prices li small{grid-column:1/-1;color:var(--muted);font-size:.85rem}
+.plans-note{margin:20px 0 0;color:var(--muted)}
+.plans-sub{font-size:1.4rem;margin:36px 0 12px}
+.cmp-wrap{overflow-x:auto}
+.cmp{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--border);border-radius:12px}
+.cmp th,.cmp td{padding:12px 10px;text-align:center;border-bottom:1px solid var(--border)}
+.cmp th:first-child{text-align:left}
+.cmp thead th{background:var(--teal-soft);color:var(--teal-dark)}
+.cmp .ic{width:20px;height:20px;fill:none;stroke:var(--teal);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
+.cmp .ic.no{stroke:#b4443a;opacity:.7}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.plans-info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:36px}
+.info-card{padding:28px;border-radius:22px;background:var(--teal-soft)}
+.info-card h3{font-size:1.25rem;margin-bottom:8px}
+.info-card p{color:var(--muted)}
+.plans-info .referral-card{padding:28px}
+.plans-cta{text-align:center;margin-top:32px}
+@media (max-width:900px){.plans-grid,.plans-info{grid-template-columns:1fr}}
+@media (max-width:420px){.plan,.info-card,.plans-info .referral-card{padding:22px}.cmp th,.cmp td{padding:10px 4px;font-size:.9rem}}
