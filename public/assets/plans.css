@@ -38,3 +38,6 @@
 .plan .check-list{order:1;margin-bottom:18px}
 .plan .plan-prices,.plan .price-line{order:2;margin-top:auto}
 
+
+.dl-count{margin:10px 0 0;font-weight:600;color:var(--teal-dark)}
+.dl-count[hidden]{display:none}
