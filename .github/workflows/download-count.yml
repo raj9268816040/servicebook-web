@@ -1,0 +1,24 @@
+name: Update download count
+on:
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sum APK downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(gh api "repos/${{ github.repository }}/releases?per_page=100" --jq '[.[].assets[] | select(.name|test("\\.apk$")) | .download_count] | add // 0')
+          echo "{\"count\":$n}" > downloads.json
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add downloads.json
+          git diff --cached --quiet || (git commit -m "Update download count" && git push)
