@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.servicecrm.app",
+      "sha256_cert_fingerprints": [
+        "EE:6D:7A:A5:B0:9D:5E:FF:31:A0:BC:0E:86:CD:53:1E:52:80:9B:FE:81:64:A4:B3:7C:BB:88:B5:A4:D0:79:58"
+      ]
+    }
+  }
+]
