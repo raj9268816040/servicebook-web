@@ -32,3 +32,9 @@
 .plans-cta{text-align:center;margin-top:32px}
 @media (max-width:900px){.plans-grid,.plans-info{grid-template-columns:1fr}}
 @media (max-width:420px){.plan,.info-card,.plans-info .referral-card{padding:22px}.cmp th,.cmp td{padding:10px 4px;font-size:.9rem}}
+
+/* features upar, price neeche */
+.plan{display:flex;flex-direction:column}
+.plan .check-list{order:1;margin-bottom:18px}
+.plan .plan-prices,.plan .price-line{order:2;margin-top:auto}
+
