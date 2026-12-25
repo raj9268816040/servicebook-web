@@ -25,10 +25,22 @@
 <ul><li>Account: email (ya Google account ka email aur naam)</li>
 <li>Business mobile, plan aur payment ka record, wallet aur referral</li>
 <li>Support ticket jo aap bhejte hain</li></ul>
-<h2>Team</h2>
-<p>Team use karne par technician ko diya gaya customer naam, address, phone, kaam ki detail aur uska bill hamare server (Supabase) se hokar jata hai, taaki owner aur technician dono ko dikhe. Ye data server par rehta hai. Ise hatwana ho to hume likhein.</p>
+<h2 id="team">Team account: server par kya, kab aur kyun jata hai</h2>
+<p>Team use na karein to aapke customers ka koi data server par nahi jata.</p>
+<p><strong>Kab kya jata hai:</strong></p>
+<ul><li>Technician ko invite karte waqt: uska email, naam aur phone.</li>
+<li>Kaam dete waqt: us customer ka naam, phone, address, kaam ka note aur samay.</li>
+<li>Technician status badle to: status, samay aur uska note.</li>
+<li>Technician bill banaye to: us bill ki detail.</li></ul>
+<p><strong>Kyun:</strong> taaki technician ke phone par kaam dikhe aur owner ke phone par status aur bill aaye. Ye data hamare database (Supabase) par rehta hai.</p>
+<p><strong>Kab hatta hai</strong> (safai har raat hoti hai):</p>
+<ul><li>Poora ya cancel hua kaam, uske status aur note ke saath: 7 din baad.</li>
+<li>Bill ki detail: owner ke phone mein aane ke 7 din baad. Sirf bill number aur record rehta hai.</li>
+<li>Jo kaam abhi khula hai, ya jo bill owner ke phone mein nahi aaya, wo tab tak server par rehta hai.</li>
+<li>Technician ka email, naam aur phone team ke record mein rehta hai. Hatwane ke liye hume likhein.</li></ul>
+<p>Owner kaam band hone ke 7 din ke andar app ek baar kholein, taaki uska record owner ke phone mein save ho jaye.</p>
 <h2>Purana data</h2>
-<p>Pehle ke versions se sync hua data abhi server par hai. Ise app mein dobara phone par la sakte hain. Hatwane ke liye hume likhein.</p>
+<p>Pehle ke versions customers ka data server par sync karte the. 25 December 2026 ko wo data server se hata diya gaya. Purani app dobara sync na kare, isliye version 1.4.0 install karein.</p>
 <h2>Caller ID aur contacts</h2>
 <p>Incoming call ka number phone ke andar hi aapke saved customers se match hota hai. Iske liye phone-state aur "display over other apps" permissions chahiye. Contacts sirf tab padhe jaate hain jab aap unhe chunte ya import karte hain.</p>
 <h2>Payment</h2>
