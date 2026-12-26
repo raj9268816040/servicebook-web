@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Payment - Service Book</title>
+<style>
+  body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f4f7fb;color:#1b2430;
+    display:flex;min-height:100vh;align-items:center;justify-content:center}
+  main{max-width:360px;margin:16px;padding:24px;background:#fff;border-radius:16px;box-shadow:0 2px 12px rgba(0,0,0,.08);text-align:center}
+  h1{font-size:20px;margin:0 0 8px}
+  p{font-size:15px;line-height:1.5;margin:8px 0}
+  .note{font-size:13px;color:#5b6675}
+  button{margin-top:14px;width:100%;padding:14px;font-size:16px;font-weight:600;color:#fff;background:#1565c0;border:0;border-radius:10px}
+  button[disabled]{opacity:.5}
+  #msg{min-height:22px;color:#b3261e;font-size:14px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Service Book - Payment</h1>
+  <p id="info">Payment page khul raha hai...</p>
+  <p id="msg" role="alert"></p>
+  <button id="pay" type="button" disabled>Payment karein</button>
+  <p class="note">Payment hone ke baad aapka plan kuch minute mein app mein chalu ho jayega. App kholkar dekh lein.</p>
+</main>
+<script>
+(function () {
+  var info = document.getElementById('info'), msg = document.getElementById('msg'), btn = document.getElementById('pay');
+  var h = location.hash.replace(/^#/, '');
+  var parts = h.split('&');
+  var sid = '';
+  try { sid = decodeURIComponent(parts[0] || ''); } catch (e) { sid = ''; }
+  var sandbox = parts.slice(1).indexOf('m=sandbox') !== -1;
+  var started = false;
+
+  function say(t) { msg.textContent = t; }
+
+  function start() {
+    if (!sid) { say('Payment link adhura hai. App se dobara payment shuru karein.'); return; }
+    if (typeof Cashfree !== 'function') { say('Payment system load nahi hua. Internet check karke dobara try karein.'); return; }
+    say(''); btn.disabled = true;
+    try {
+      var cf = Cashfree({ mode: sandbox ? 'sandbox' : 'production' });
+      cf.checkout({ paymentSessionId: sid, redirectTarget: '_self' });
+    } catch (e) {
+      say('Payment shuru nahi ho paya. Dobara try karein.');
+    }
+    setTimeout(function () { btn.disabled = false; }, 4000);
+  }
+
+  btn.addEventListener('click', start);
+
+  if (!sid) {
+    info.textContent = 'Payment link sahi nahi hai.';
+    say('Payment link adhura hai. App se dobara payment shuru karein.');
+    return;
+  }
+  info.textContent = 'Niche "Payment karein" dabayein.';
+  var s = document.createElement('script');
+  s.src = 'https://sdk.cashfree.com/js/v3/cashfree.js';
+  s.onload = function () { btn.disabled = false; if (!started) { started = true; start(); } };
+  s.onerror = function () { say('Payment system load nahi hua. Internet check karke dobara try karein.'); btn.disabled = false; };
+  document.head.appendChild(s);
+})();
+</script>
+</body>
+</html>
